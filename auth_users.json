@@ -1,0 +1,9 @@
+{
+  "_comment": "Private \u2014 add TOTP to Google Authenticator.",
+  "users": {
+    "LucaFerrell.7": {
+      "password_bcrypt": "$2b$12$0jPxG.G.t9Ef4c53MGsiMu.WTkCjmV3a/3e.7M9TBWRzjABoymy/e",
+      "totp_secret_base32": "SEPF3MIQCY7TQJ7YAQW2TCLRQKRA22ZI"
+    }
+  }
+}

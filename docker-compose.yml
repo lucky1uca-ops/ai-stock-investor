@@ -1,0 +1,21 @@
+services:
+  ai-stock-investor:
+    build: .
+    ports:
+      - "8501:8501"
+    env_file:
+      - .env
+    environment:
+      # Override in .env — never commit real secrets
+      - AUTH_SECRET_KEY=${AUTH_SECRET_KEY:-}
+      - ALPACA_API_KEY=${ALPACA_API_KEY:-}
+      - ALPACA_SECRET_KEY=${ALPACA_SECRET_KEY:-}
+      - POLYGON_API_KEY=${POLYGON_API_KEY:-}
+      - FINNHUB_API_KEY=${FINNHUB_API_KEY:-}
+      - PRO_STACK_REALTIME_POLL=${PRO_STACK_REALTIME_POLL:-0}
+    restart: unless-stopped
+    volumes:
+      # Persist paper state / brain config on the host
+      - ./paper_state.json:/app/paper_state.json
+      - ./brain_config.json:/app/brain_config.json
+      - ./auth_users.json:/app/auth_users.json

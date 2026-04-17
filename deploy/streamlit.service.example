@@ -1,0 +1,23 @@
+# Example systemd unit: run Streamlit as a dedicated user, localhost only.
+#   sudo cp deploy/streamlit.service.example /etc/systemd/system/streamlit-ai-investor.service
+#   sudo systemctl daemon-reload
+#   sudo systemctl enable --now streamlit-ai-investor
+#
+# Adjust User, WorkingDirectory, and EnvironmentFile paths.
+
+[Unit]
+Description=AI Stock Investor (Streamlit)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+Group=www-data
+WorkingDirectory=/opt/ai_stock_investor
+EnvironmentFile=-/opt/ai_stock_investor/.env
+ExecStart=/opt/ai_stock_investor/.venv/bin/streamlit run app.py --server.address=127.0.0.1 --server.port=8501 --server.headless=true
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,3 @@
+# Optional: TrendSpider-style single-file demo (trendspider_style_ai_platform.py)
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0

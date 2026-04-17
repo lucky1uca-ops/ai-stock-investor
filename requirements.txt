@@ -1,0 +1,26 @@
+# Local: venv + pip install -r requirements.txt
+# Render: Web Service → build line above → start: streamlit run app.py --server.headless=true --server.address=0.0.0.0 --server.port=$PORT
+# Optional: pip install -r requirements-pro-stack.txt (Alpaca)
+
+# --- UI ---
+streamlit>=1.40.0
+extra-streamlit-components>=0.1.60
+streamlit-autorefresh>=1.0.1
+
+# --- Data & numerics ---
+pandas>=2.0.0
+numpy>=1.24.0
+yfinance>=0.2.36
+ta>=0.11.0
+
+# --- Charts ---
+plotly>=5.18.0
+
+# --- HTTP & time ---
+requests>=2.31.0
+pytz>=2024.1
+
+# --- Auth (login, TOTP, signed cookies) ---
+bcrypt>=4.1.0
+pyotp>=2.9.0
+itsdangerous>=2.1.0

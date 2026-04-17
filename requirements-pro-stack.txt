@@ -1,0 +1,2 @@
+# Optional: Alpaca broker + market data (install in same venv as main app)
+alpaca-trade-api>=3.0.0

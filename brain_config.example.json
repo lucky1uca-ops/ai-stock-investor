@@ -1,0 +1,28 @@
+{
+  "_comment": "Host this file anywhere (GitHub raw, S3, your server). Set URL in the app sidebar or env BRAIN_CONFIG_URL. Refetched ~daily. Stock-of-the-day scan uses the same thresholds/features.",
+  "engine_label": "my-custom-brain-2026.04.18",
+  "threshold_buy": 64,
+  "threshold_dont": 36,
+  "scale_trend": 1.0,
+  "scale_mr": 1.0,
+  "blend_trend_coef": 0.45,
+  "blend_mr_coef": 0.55,
+  "blend_trendspider": 0.22,
+  "adx_center": 18,
+  "adx_spread": 32,
+  "features": {
+    "use_vix": true,
+    "use_roc": true,
+    "use_obv": true,
+    "use_di": true,
+    "use_spy_rs": true,
+    "use_ma200": true,
+    "use_macd_cross": true,
+    "use_range_52w": true,
+    "use_squeeze_breakout": true,
+    "use_anti_chase": true,
+    "use_divergence_guard": true,
+    "use_rsi_velocity": true,
+    "use_cci": true
+  }
+}

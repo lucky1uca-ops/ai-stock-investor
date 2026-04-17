@@ -1,0 +1,19 @@
+{
+  "_readme": "Conservative heuristic preset — NOT Bloomberg/proprietary tech. Copy to brain_config.json or host as remote URL. Stricter BUY bar, damped mean-reversion noise.",
+  "engine_label": "institutional-heuristic-v1",
+  "threshold_buy": 68,
+  "threshold_dont": 34,
+  "scale_trend": 1.05,
+  "scale_mr": 0.92,
+  "blend_trend_coef": 0.5,
+  "blend_mr_coef": 0.5,
+  "adx_center": 19,
+  "adx_spread": 30,
+  "features": {
+    "use_vix": true,
+    "use_roc": true,
+    "use_obv": true,
+    "use_di": true,
+    "use_spy_rs": true
+  }
+}

@@ -1,0 +1,3 @@
+# Optional: fortress_gateway_onefile.py (same deps as minimal FastAPI)
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0

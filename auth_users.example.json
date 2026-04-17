@@ -1,0 +1,4 @@
+{
+  "_readme": "Run `python setup_auth.py` to generate `auth_users.json`. Optional per-user `extra_pins_bcrypt`: three bcrypt hashes for extra login codes after TOTP. Or set env AUTH_PIN_1, AUTH_PIN_2, AUTH_PIN_3 for the same three codes for all users. Set AUTH_DISABLED=1 only for local dev.",
+  "users": {}
+}
